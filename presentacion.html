@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentación | Portafolio Académico — Universidad Autónoma de Ica</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="banner ">
+    <div class="banner__contenido">
+        <p class="banner__eyebrow">Ingeniería de Sistemas · Informática para la Toma de Decisiones · 2026-II</p>
+        <h1 class="banner__titulo">Presentación del portafolio</h1>
+        <p class="banner__sub">Qué es, para qué sirve y cómo está organizado</p>            </div>
+</header>
+
+<nav class="nav" aria-label="Navegación principal">
+    <div class="nav__interior">
+        <a class="nav__marca" href="index.html">
+            <span class="nav__marca-logo"><img src="img/logo-autonoma.png" alt="Universidad Autónoma de Ica"></span>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <ul class="nav__lista" id="navLista">
+                            <li><a href="index.html" class="">Inicio</a></li>
+                            <li><a href="presentacion.html" class="activo">Presentación</a></li>
+                            <li><a href="indice.html" class="">Índice</a></li>
+                            <li><a href="semanas.html" class="">Evidencias</a></li>
+                            <li><a href="reflexion.html" class="">Reflexión final</a></li>
+                    </ul>
+    </div>
+</nav>
+
+<main class="contenedor">
+
+<section class="seccion revelar">
+    <div class="seccion__cabecera"><h2>Propósito del portafolio</h2></div>
+    <div class="tarjeta texto-academico">
+        <p>Este portafolio es una recopilación organizada de las actividades prácticas desarrolladas durante las sesiones de laboratorio del curso <strong>Informática para la Toma de Decisiones</strong>. Su finalidad es evidenciar el progreso académico, el dominio de las herramientas informáticas y la capacidad de aplicar los conocimientos adquiridos a situaciones propias de una organización.</p>
+        <p>No se limita a reunir archivos o capturas de pantalla: para cada semana se explica <strong>qué se aprendió, cómo se aplicó y qué utilidad tiene en la formación profesional</strong>, y se conserva el archivo original editable, con sus fórmulas, funciones y configuraciones, para permitir la verificación de los resultados.</p>
+    </div>
+</section>
+
+<section class="seccion revelar">
+    <div class="seccion__cabecera"><h2>Objetivos</h2></div>
+    <div class="rejilla rejilla--2">
+        <div class="tarjeta">
+            <h3>Objetivo general</h3>
+            <p>Documentar y sustentar el proceso de aprendizaje del curso Informática para la Toma de Decisiones mediante la organización de las evidencias desarrolladas durante las quince semanas, evidenciando el dominio de herramientas informáticas aplicadas a la toma de decisiones.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>Objetivos específicos</h3>
+            <ul class="lista-check">
+                <li>Organizar cronológicamente los laboratorios y evaluaciones de cada semana.</li>
+                <li>Describir los casos, las herramientas de Excel empleadas y los resultados obtenidos.</li>
+                <li>Reflexionar sobre los aprendizajes, las dificultades y las mejoras.</li>
+                <li>Aplicar conocimientos de programación web en la elaboración del portafolio.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="seccion revelar">
+    <div class="seccion__cabecera"><h2>Competencias y capacidades desarrolladas</h2>
+        <p>Resumen de lo trabajado hasta el momento en el curso.</p></div>
+    <div class="rejilla rejilla--3">
+        <div class="tarjeta"><h3>Procesamiento de datos</h3><p>Fórmulas, funciones, referencias, validación y formato condicional para organizar y depurar información.</p></div>
+        <div class="tarjeta"><h3>Análisis y visualización</h3><p>Gráficos, minigráficos, dashboards, estadística descriptiva, filtros, subtotales y tablas de resumen.</p></div>
+        <div class="tarjeta"><h3>Automatización y consulta</h3><p>Funciones de búsqueda, listas desplegables y controles de formulario para interfaces interactivas.</p></div>
+        <div class="tarjeta"><h3>Toma de decisiones</h3><p>Aplicación de las etapas del proceso decisorio, comparación de alternativas y análisis de escenarios.</p></div>
+        <div class="tarjeta"><h3>Pensamiento crítico</h3><p>Contraste de afirmaciones con datos, reconocimiento de limitaciones y revisión de decisiones.</p></div>
+        <div class="tarjeta"><h3>Comunicación profesional</h3><p>Redacción de conclusiones y recomendaciones sustentadas para la gerencia.</p></div>
+    </div>
+</section>
+
+<section class="seccion revelar">
+    <div class="seccion__cabecera"><h2>Estructura del portafolio</h2></div>
+    <div class="tarjeta">
+        <ul class="lista-check">
+            <li><strong>Portada (Inicio):</strong> datos institucionales, asignatura, título, estudiante, docente y periodo académico; además de la misión y la visión institucionales.</li>
+            <li><strong>Índice:</strong> relación de las actividades organizadas por semana y contenidos cubiertos.</li>
+            <li><strong>Presentación:</strong> propósito, objetivos, competencias y metodología.</li>
+            <li><strong>Evidencias de laboratorio:</strong> por cada semana, el tema, el objetivo, el desarrollo, las herramientas aplicadas, las capturas de evidencia, el aprendizaje y aplicación, y el archivo de trabajo.</li>
+            <li><strong>Reflexión final:</strong> valoración personal de los aprendizajes y competencias adquiridas.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="seccion revelar">
+    <div class="seccion__cabecera"><h2>Metodología y tecnologías</h2></div>
+    <div class="tarjeta texto-academico">
+        <p>Las evidencias (libros de Excel y documentos de Word) se almacenan en carpetas por semana dentro del servidor local. El sitio las presenta automáticamente mediante <strong>PHP</strong>, que lee los datos de un archivo central y genera cada página a partir de una plantilla única; el diseño se construye con <strong>HTML5</strong> y <strong>CSS3</strong>, y la interacción básica con <strong>JavaScript</strong>. El proyecto se ejecuta con <strong>XAMPP</strong> (Apache) y fue desarrollado en <strong>Visual Studio Code</strong>.</p>
+        <div class="chips">
+            <span class="chip">PHP</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">XAMPP / Apache</span><span class="chip">Visual Studio Code</span><span class="chip">Microsoft Excel</span><span class="chip">Microsoft Word</span>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="pie">
+    <div class="pie__interior">
+        <div class="pie__logos">
+            <img src="img/logo-autonoma.png" alt="Autónoma de Ica">
+            <img class="pie__uai" src="img/logo-uai.png" alt="UAI">
+        </div>
+        <div class="pie__texto">
+            <strong>Portafolio académico — Informática para la Toma de Decisiones</strong>
+            <span>Benjamín Fernando Quispe Pacheco · Ingeniería de Sistemas · IV ciclo · Sección AP - CH</span>
+            <span>Universidad Autónoma de Ica · Ica, Perú · 2026-II</span>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
