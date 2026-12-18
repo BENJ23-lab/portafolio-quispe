@@ -1,0 +1,255 @@
+/* ============ Portafolio académico — Universidad Autónoma de Ica ============ */
+:root{
+    --azul:#0b2a6f; --azul-2:#123a8f; --azul-3:#1d4fb8; --rojo:#c8102e;
+    --plata:#c9cfdb; --fondo:#eef1f7; --blanco:#fff; --texto:#1c2540; --suave:#5a6482;
+    --borde:#d9deea; --sombra:0 10px 30px rgba(11,42,111,.10);
+    --serif: Georgia,"Times New Roman",serif;
+    --sans: "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--texto);background:var(--fondo);line-height:1.65;font-size:17px}
+img{max-width:100%;display:block}
+a{color:var(--azul-3)}
+h1,h2,h3{font-family:var(--serif);color:var(--azul);line-height:1.2;margin:0 0 .5em}
+h2{font-size:1.9rem}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+
+/* ---------- Banner con el fondo institucional ---------- */
+.banner{
+    background:#e9ecf4 url("../img/fondo.jpg") left top / cover no-repeat;
+    min-height:250px;display:flex;align-items:center;justify-content:flex-end;
+    padding:2rem 6vw;position:relative;
+}
+.banner__contenido{max-width:560px;text-align:right}
+.banner__eyebrow{margin:0 0 .4rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--azul-2);font-weight:600}
+.banner__titulo{font-size:clamp(1.8rem,3.6vw,2.8rem);margin:0;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.banner__sub{margin:.6rem 0 0;color:var(--suave);font-size:1.05rem}
+.banner--inicio{min-height:min(88vh,760px);justify-content:center;align-items:center}
+.banner--inicio .banner__contenido{
+    text-align:center;max-width:700px;background:rgba(255,255,255,.72);backdrop-filter:blur(6px);
+    padding:2.2rem 2.4rem;border-radius:18px;border:1px solid rgba(255,255,255,.9);box-shadow:var(--sombra);
+}
+.banner--inicio .banner__titulo{font-size:clamp(2.2rem,5vw,3.6rem)}
+.banner__acciones{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+
+/* ---------- Botones ---------- */
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:2px solid transparent;transition:.2s;cursor:pointer;font-family:var(--sans)}
+.btn--primario{background:var(--azul);color:#fff}
+.btn--primario:hover{background:var(--azul-3);transform:translateY(-2px)}
+.btn--claro{background:#fff;color:var(--azul);border-color:var(--azul)}
+.btn--claro:hover{background:var(--azul);color:#fff}
+.btn--rojo{background:var(--rojo);color:#fff}
+.btn--rojo:hover{background:#a50d26}
+.btn--chico{padding:.45rem 1rem;font-size:.85rem}
+
+/* ---------- Navegación ---------- */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--rojo);box-shadow:0 4px 16px rgba(11,42,111,.12)}
+.nav__interior{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.2rem}
+.nav__marca-logo img{height:52px;width:auto}
+.nav__lista{list-style:none;margin:0;padding:0;display:flex;gap:.3rem}
+.nav__lista a{display:block;padding:1.1rem 1rem;text-decoration:none;color:var(--azul);font-weight:600;font-size:.95rem;border-bottom:3px solid transparent;margin-bottom:-3px}
+.nav__lista a:hover{color:var(--azul-3)}
+.nav__lista a.activo{border-bottom-color:var(--azul)}
+.nav__toggle{display:none;background:none;border:0;font-size:1.6rem;color:var(--azul);cursor:pointer}
+
+/* ---------- Estructura ---------- */
+.contenedor{max-width:1120px;margin:0 auto;padding:2.5rem 1.2rem 4rem}
+.seccion{margin-bottom:3.5rem}
+.seccion__cabecera{text-align:center;margin-bottom:2rem}
+.seccion__cabecera p{color:var(--suave);max-width:680px;margin:0 auto}
+.seccion__cabecera h2::after{content:"";display:block;width:70px;height:4px;margin:.6rem auto 0;border-radius:4px;background:linear-gradient(90deg,var(--azul),var(--rojo))}
+.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:16px;padding:1.8rem;box-shadow:var(--sombra);position:relative;overflow:hidden}
+.rejilla{display:grid;gap:1.4rem}
+.rejilla--2{grid-template-columns:repeat(2,1fr)}
+.rejilla--3{grid-template-columns:repeat(3,1fr)}
+.rejilla--4{grid-template-columns:repeat(4,1fr)}
+
+/* ---------- Misión y visión ---------- */
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.mv__item{background:#fff;border-radius:18px;padding:2.2rem 2rem;box-shadow:var(--sombra);position:relative;overflow:hidden;border-top:6px solid var(--azul)}
+.mv__item--vision{border-top-color:var(--rojo)}
+.mv__item::after{content:"";position:absolute;right:-30px;bottom:-30px;width:240px;height:150px;background:url("../img/logo-uai.png") center/contain no-repeat;opacity:.07}
+.mv__etiqueta{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#fff;background:var(--azul);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem}
+.mv__item--vision .mv__etiqueta{background:var(--rojo)}
+.mv__item p{position:relative;z-index:1;font-size:1.05rem;text-align:justify;margin:0}
+.identidad{display:flex;align-items:center;justify-content:center;margin:0 auto 1.8rem}
+.identidad img{height:130px;filter:drop-shadow(0 8px 14px rgba(11,42,111,.25))}
+
+/* ---------- Texto académico ---------- */
+.texto-academico p{text-align:justify}
+.pilares .tarjeta{text-align:center}
+.pilares .num{font-family:var(--serif);font-size:2.2rem;color:var(--rojo);font-weight:700;line-height:1}
+.pilares h3{margin-top:.5rem}
+.pilares p{font-size:.95rem;color:var(--suave);margin:0}
+
+/* ---------- Ficha del estudiante ---------- */
+.ficha{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:center}
+.ficha__logo{display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#f4f6fb,#e3e8f4);border-radius:14px;padding:1rem;height:100%}
+.ficha__logo img{width:150px;filter:drop-shadow(0 6px 10px rgba(11,42,111,.3))}
+.ficha dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:.45rem 1rem}
+.ficha dt{font-weight:700;color:var(--azul);font-size:.9rem}
+.ficha dd{margin:0}
+
+/* ---------- Avance ---------- */
+.avance__barra{height:16px;background:#e1e6f2;border-radius:999px;overflow:hidden;margin:.6rem 0 .4rem}
+.avance__barra span{display:block;height:100%;background:linear-gradient(90deg,var(--azul),var(--azul-3) 70%,var(--rojo));border-radius:999px}
+.avance__datos{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1rem}
+.dato{text-align:center}
+.dato strong{display:block;font-family:var(--serif);font-size:2rem;color:var(--azul);line-height:1}
+.dato span{font-size:.85rem;color:var(--suave)}
+.mini{display:grid;grid-template-columns:repeat(15,1fr);gap:6px;margin-top:1rem}
+.mini a{display:flex;align-items:center;justify-content:center;aspect-ratio:1;border-radius:8px;font-size:.8rem;font-weight:700;text-decoration:none;background:var(--azul);color:#fff;transition:.2s}
+.mini a:hover{transform:translateY(-3px)}
+.mini a.pend{background:#dfe4f0;color:#8590ad}
+
+/* ---------- Tarjetas de semanas ---------- */
+.semana-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;padding:0;transition:.25s}
+.semana-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,42,111,.18)}
+.semana-card__cab{background:linear-gradient(120deg,var(--azul),var(--azul-3));color:#fff;padding:1rem 1.3rem;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+.semana-card__cab::after{content:"";position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:110px;height:66px;background:url("../img/logo-uai.png") center/contain no-repeat;opacity:.16;filter:brightness(0) invert(1)}
+.semana-card__num{font-family:var(--serif);font-size:1.25rem;font-weight:700}
+.semana-card--pend .semana-card__cab{background:linear-gradient(120deg,#8590ad,#a5aec7)}
+.semana-card__cuerpo{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.semana-card__cuerpo h3{font-size:1.02rem;font-family:var(--sans);font-weight:700;margin-bottom:.4rem}
+.semana-card__caso{font-size:.86rem;color:var(--suave);margin-bottom:.9rem}
+.semana-card__pie{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--suave)}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.2rem .7rem;border-radius:999px;background:rgba(255,255,255,.2);color:#fff;position:relative;z-index:1}
+.badge--ok{background:#e4f5ea;color:#13683a}
+.badge--pend{background:#eceff6;color:#6b7694}
+.badge--comp{background:#fff1d6;color:#8a5a00}
+
+/* ---------- Página de semana ---------- */
+.migas{font-size:.88rem;color:var(--suave);margin-bottom:1.4rem}
+.migas a{text-decoration:none}
+.semana-layout{display:grid;grid-template-columns:2fr 1fr;gap:1.6rem;align-items:start}
+.bloque{margin-bottom:1.6rem}
+.bloque h2{font-size:1.35rem;display:flex;align-items:center;gap:.6rem}
+.bloque h2::before{content:"";width:6px;height:1.3rem;background:var(--rojo);border-radius:3px}
+.logro{background:linear-gradient(135deg,#f3f6fd,#e8eefb);border-left:5px solid var(--azul);padding:1.2rem 1.4rem;border-radius:0 12px 12px 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#e8eefb;color:var(--azul);padding:.3rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.lista-check{list-style:none;padding:0;margin:0}
+.lista-check li{position:relative;padding-left:1.9rem;margin-bottom:.7rem}
+.lista-check li::before{content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--azul);color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;line-height:1}
+.reflexion{font-family:var(--serif);font-style:italic;font-size:1.08rem;border-left:4px solid var(--rojo);padding-left:1.2rem;color:#2c3658}
+.lateral .tarjeta{margin-bottom:1.2rem;padding:1.4rem}
+.lateral h3{font-size:1.05rem}
+.lateral dl{margin:0;font-size:.92rem}
+.lateral dt{font-weight:700;color:var(--azul);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;margin-top:.8rem}
+.lateral dt:first-child{margin-top:0}
+.lateral dd{margin:.15rem 0 0}
+
+.archivo{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border:1px solid var(--borde);border-radius:14px;background:#fff;margin-bottom:.9rem;transition:.2s}
+.archivo:hover{border-color:var(--azul-3);box-shadow:0 6px 18px rgba(11,42,111,.12)}
+.archivo__icono{flex:0 0 52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;color:#fff;letter-spacing:.03em}
+.ico-xls{background:#1d7a46}.ico-doc{background:#1d4fb8}.ico-pdf{background:#c8102e}.ico-ppt{background:#d2501a}.ico-zip{background:#6b7694}
+.archivo__info{flex:1;min-width:0}
+.archivo__info strong{display:block;color:var(--azul);font-size:1rem;line-height:1.3}
+.archivo__info small{display:block;color:var(--suave);font-size:.85rem;margin-top:.15rem}
+.archivo__meta{font-size:.78rem;color:#8590ad;margin-top:.25rem}
+.archivo__acciones{display:flex;gap:.5rem;flex-wrap:wrap}
+.archivo--falta{opacity:.6;border-style:dashed}
+
+.vacio{text-align:center;padding:3rem 1.5rem}
+.vacio img{height:90px;margin:0 auto 1rem;opacity:.5}
+.vacio p{color:var(--suave);max-width:520px;margin:0 auto}
+
+.paginacion{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;flex-wrap:wrap}
+
+/* ---------- Referencias ---------- */
+.refs{padding-left:1.6rem}
+.refs li{margin-bottom:.8rem;text-indent:-1.6rem;padding-left:1.6rem}
+
+/* ---------- Pie ---------- */
+.pie{background:linear-gradient(120deg,var(--azul),#06163f);color:#dfe6f7;border-top:4px solid var(--rojo)}
+.pie__interior{max-width:1120px;margin:0 auto;padding:2rem 1.2rem;display:flex;gap:2rem;align-items:center;flex-wrap:wrap}
+.pie__logos{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:14px;padding:.5rem 1.2rem}
+.pie__logos img{height:56px;width:auto}
+.pie__logos .pie__uai{height:46px}
+.pie__texto{display:flex;flex-direction:column;font-size:.9rem;gap:.15rem}
+.pie__texto strong{color:#fff;font-size:1rem}
+
+/* ---------- Animación ---------- */
+.revelar{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.revelar.visible{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+    .rejilla--4{grid-template-columns:repeat(2,1fr)}
+    .rejilla--3{grid-template-columns:repeat(2,1fr)}
+    .semana-layout{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+    body{font-size:16px}
+    .banner{justify-content:center;padding:1.5rem 1rem;min-height:220px;background-position:left top}
+    .banner__contenido{text-align:center;background:rgba(255,255,255,.78);padding:1.2rem;border-radius:14px}
+    .banner--inicio{min-height:85vh;align-items:flex-end;padding-bottom:3rem}
+    .mv,.rejilla--2,.rejilla--3,.rejilla--4{grid-template-columns:1fr}
+    .ficha{grid-template-columns:1fr}
+    .ficha dl{grid-template-columns:1fr}
+    .ficha dt{margin-top:.5rem}
+    .mini{grid-template-columns:repeat(5,1fr)}
+    .nav__toggle{display:block}
+    .nav__lista{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:.5rem 1rem 1rem;border-bottom:3px solid var(--rojo);box-shadow:0 12px 20px rgba(0,0,0,.1)}
+    .nav__lista.abierto{display:flex}
+    .nav__lista a{padding:.8rem .4rem;border-bottom:1px solid var(--borde);margin:0}
+    .archivo{flex-wrap:wrap}
+    .archivo__acciones{width:100%}
+}
+@media print{.nav,.banner__acciones,.archivo__acciones,.paginacion{display:none}.banner{min-height:120px}}
+
+/* ====== Actividad de laboratorio (formato de la guía) ====== */
+.actividad{padding:2rem 2rem 1.4rem}
+.actividad__etiqueta{margin:0 0 1.2rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rojo)}
+.campo{padding:1rem 0;border-top:1px solid var(--borde)}
+.campo:first-of-type{border-top:0;padding-top:0}
+.campo__rotulo{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--azul);margin-bottom:.45rem}
+.campo__rotulo--sub{margin-top:1.1rem;color:var(--suave)}
+.campo__valor{margin:0;text-align:justify}
+.campo__valor--tema{font-family:var(--serif);font-size:1.35rem;line-height:1.3;color:var(--azul);text-align:left}
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.galeria__item{margin:0;border:1px solid var(--borde);border-radius:12px;overflow:hidden;background:#fafbfe}
+.galeria__item:only-child{grid-column:1 / -1}
+.galeria__item a{display:block;background:#fff;cursor:zoom-in}
+.galeria__item img{width:100%;height:auto;max-height:340px;object-fit:contain;background:#fff;transition:.2s}
+.galeria__item a:hover img{transform:scale(1.015)}
+.galeria__item figcaption{padding:.55rem .8rem;font-size:.82rem;color:var(--suave);border-top:1px solid var(--borde);line-height:1.4}
+.galeria__nota{margin:.6rem 0 0;font-size:.8rem;color:#8590ad}
+.archivo__info code,.tabla code{display:block;font-family:Consolas,Menlo,monospace;font-size:.82rem;color:#2c3658;background:#eef1f7;padding:.15rem .5rem;border-radius:6px;margin:.25rem 0;word-break:break-all;width:fit-content;max-width:100%}
+.campo--archivos .archivo:last-child{margin-bottom:0}
+
+/* ====== Visor de capturas (lightbox) ====== */
+.visor{position:fixed;inset:0;z-index:200;background:rgba(6,16,45,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem;cursor:zoom-out}
+.visor.abierto{display:flex}
+.visor img{max-width:96vw;max-height:80vh;background:#fff;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.visor p{color:#e6ebf8;margin:1rem 0 0;max-width:900px;text-align:center;font-size:.95rem}
+.visor__cerrar{position:absolute;top:1rem;right:1.4rem;color:#fff;font-size:2rem;line-height:1;background:none;border:0;cursor:pointer}
+
+/* ====== Índice (tablas) ====== */
+.tabla-wrap{padding:0;overflow-x:auto}
+.tabla{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla th{background:var(--azul);color:#fff;text-align:left;padding:.8rem 1rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.tabla td{padding:.85rem 1rem;border-top:1px solid var(--borde);vertical-align:top}
+.tabla tbody tr:hover{background:#f5f8ff}
+.tabla td small{display:block;color:var(--suave);font-size:.82rem;margin-top:.15rem}
+.tabla td a{text-decoration:none}
+.tabla__sem a{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--azul);color:#fff;font-weight:700}
+.tabla__herr{font-size:.85rem;color:var(--suave)}
+.fila-pend{opacity:.55}
+.fila-pend .tabla__sem a{background:#8590ad}
+.tabla td.chips{display:flex;flex-wrap:wrap;gap:.4rem;border-top:1px solid var(--borde)}
+.chip--link{text-decoration:none;transition:.2s}
+.chip--link:hover{background:var(--azul);color:#fff}
+
+/* ====== Reflexión: preguntas ====== */
+.pregunta{margin-bottom:1.4rem}
+.pregunta h3{display:flex;gap:.8rem;align-items:flex-start;font-size:1.15rem}
+.pregunta__n{flex:0 0 2rem;height:2rem;border-radius:50%;background:var(--rojo);color:#fff;font-family:var(--sans);font-size:.95rem;display:flex;align-items:center;justify-content:center;margin-top:.1rem}
+
+@media (max-width:720px){
+    .galeria{grid-template-columns:1fr}
+    .actividad{padding:1.3rem 1.1rem}
+    .tabla{font-size:.88rem}
+}
